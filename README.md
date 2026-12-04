@@ -1,4 +1,7 @@
 # Cox
+
+[![CI](https://github.com/leooon-shi/cox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/leooon-shi/cox/actions/workflows/ci.yml)
+
 Cox is an event-driven architecture designed for high performance.
 
 A reactor core (epoll, timerfd, eventfd) with TCP and Unix-domain transports,
